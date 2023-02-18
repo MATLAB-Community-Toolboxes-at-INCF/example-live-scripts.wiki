@@ -1,0 +1,1 @@
+These wiki pages supplement the [README](https://github.com/INCF/example-live-scripts)with more detailed information about this repository.

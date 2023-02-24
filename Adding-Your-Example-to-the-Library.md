@@ -4,15 +4,13 @@ This library collects together examples from diverse independent contributors. T
 * Each example artifact (original or derivative) is located in its own folder with its own license file
 * Each example artifact (original or derivative) has a named owner (organization/lab/individual)
 
-To submit an example artifact, example authors should submit a [**GitHub pull request**](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests) adding a new folder to the repository contents & following the guidelines below. 
+To submit an example artifact, example authors should submit a [**GitHub pull request**](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests) adding a new folder to the repository contents & following the guidelines below. Library admins will review the pull request.  
 
 Before submitting, example authors should carefully consider whether their example original will be: 
 * **Native to library** (the library acts as the host for the example original), or 
 * **External to library** (the library acts as a 'repeater' for the example original hosted elsewhere)
 
 Guidelines are provided for both cases below. 
-
-Library admins will review the pull request to ensure the example fits the library & the guidelines below are followed. 
 
 # Native Example Guidelines
 ## Folder Location

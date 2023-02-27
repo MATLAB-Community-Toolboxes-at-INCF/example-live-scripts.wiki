@@ -12,21 +12,21 @@ Before submitting, example authors should carefully consider whether their examp
 
 Guidelines are provided for both cases below. 
 
-# Native Example Guidelines
-## Folder Location
+# Native Hosting Guidelines
+### Folder Location
 `<dandiset id>/<org/lab/individual- first commit year>/<mnemonic>/<code>`
 
-## Example Licensing 
+### Example Licensing 
 Natively hosted examples should use a permissive license option from [ChooseALicense.com](https://choosealicense.com/), e.g. MIT or BSD.
 
-# External Example Guidelines
-## Folder Location
+# External Hosting Guidelines
+### Folder Location
 `<dandiset id>/<external repository org>/<external repository name>/<code>`
 
-## Example Duplication Options 
+### Example Duplication Options 
 Examples can be either *cloned* (easier) or *mirrored* (more flexible), as described below. 
 
-### Cloned Examples
+#### Cloned Examples
 IF the external example repository uses:
 1. a [permissive license option](https://choosealicense.com/)
 1. [GitHub releases](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository)
@@ -35,5 +35,5 @@ THEN the external example owner has the option to simply copy (clone) specifiic 
 
 This simplicity comes with one author responsibility: the cloned example README should be minimally modified to include a header that 1) points to source repository & 2) identifies the release copied. If the copied release is  later updated (e.g., for new releases), this header should be updated accordingly in the example library. 
 
-### Mirrored Examples
+#### Mirrored Examples
 Besides the convenient case of Cloned Examples outlined above, [git submodule](https://git-scm.com/book/en/v2/Git-Tools-Submodules) is the expected workflow to mirror the example from the source repository to the example library.

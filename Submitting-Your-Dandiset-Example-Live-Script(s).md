@@ -31,7 +31,7 @@ IF the external example repository uses:
 1. a [permissive license option](https://choosealicense.com/)
 1. [GitHub releases](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository)
 
-THEN the external example owner has the option to simply copy (clone) specifiic release contents into the DANDI example repository. This is (for some) a simpler option than the Mirrored Example option below (which uses git submodule).
+THEN the external example owner has the option to simply copy (clone) specific release contents into the DANDI example repository. This is (for some) a simpler option than the Mirrored Example option below (which uses git submodule).
 
 This simplicity comes with one author responsibility: the cloned example README should be minimally modified to include a header that 1) points to source repository & 2) identifies the release copied. If the copied release is  later updated (e.g., for new releases), this header should be updated accordingly in the example library. 
 

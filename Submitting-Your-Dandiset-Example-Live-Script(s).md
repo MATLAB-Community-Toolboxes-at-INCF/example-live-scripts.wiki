@@ -14,14 +14,14 @@ Guidelines are provided for both cases below.
 
 # Native Hosting Guidelines
 ### Folder Location
-`<dandiset id>/<org/lab/individual- first commit year>/<mnemonic>/<code>`
+`<dandiset id>/<org or individual- first commit year>/<mnemonic>/<code>`
 
 ### Example Licensing 
 Natively hosted examples should use a permissive license option from [ChooseALicense.com](https://choosealicense.com/), e.g. MIT or BSD.
 
 # External Hosting Guidelines
 ### Folder Location
-`<dandiset id>/<external repository org>/<external repository name>/<code>`
+`<dandiset id>/<external repository org or individual>/<external repository name>/<code>`
 
 ### Example Duplication Options 
 Examples can be either *cloned* (easier) or *mirrored* (more flexible), as described below. 

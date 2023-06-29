@@ -8,7 +8,7 @@ To submit an example artifact, example authors should submit a [**GitHub pull re
 
 Before submitting, example authors should carefully consider whether their example original will be: 
 * **Library Hosted** (the library acts as the host for the example original), or 
-* **Externally Hosted** (the library acts as a 'repeater' for the example original hosted elsewhere)
+* **Externally Hosted** (the library mirrors the example original hosted elsewhere)
 
 Guidelines are provided for both cases below. 
 
